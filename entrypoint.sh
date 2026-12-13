@@ -29,7 +29,7 @@ cat > /etc/sing-box/config.json <<EOF
       }
     },
     {
-      "type": "dokodemo-door",
+      "type": "direct",
       "tag": "relay-user",
       "listen": "::",
       "listen_port": 2222,
@@ -38,7 +38,7 @@ cat > /etc/sing-box/config.json <<EOF
       "override_port": ${RELAY_PORT_USER}
     },
     {
-      "type": "dokodemo-door",
+      "type": "direct",
       "tag": "relay-root",
       "listen": "::",
       "listen_port": 2223,
